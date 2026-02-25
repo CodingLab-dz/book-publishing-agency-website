@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+📚 Book Publishing Management System
+A custom-branded web application designed for a professional publishing agency. This platform features a high-conversion landing page, a public book catalog, and a secure administrative dashboard for real-time inventory and content management.
 
-# Run and deploy your AI Studio app
+🎨 Custom Branding & UI
+The application's visual identity, including the color palette, typography, and layout components, has been strictly customized to align with the client’s corporate logo and brand guidelines, ensuring a seamless brand experience.
 
-This contains everything you need to run your app locally.
+🚀 Key Features
+Dynamic Landing Page: A modern, SEO-optimized entry point for the agency.
 
-View your app in AI Studio: https://ai.studio/apps/3fb7ff34-0f9b-4532-8480-d4cd1c907971
+Book Catalog: A searchable and filterable list of published works.
 
-## Run Locally
+Admin Dashboard: A private interface for staff to:
 
-**Prerequisites:**  Node.js
+Add new book releases.
 
+Edit existing book details (titles, authors, descriptions).
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Delete or archive out-of-print books.
+
+Persistent Storage: Fully integrated with a relational database to ensure data integrity.
+
+🛠️ Technical Stack
+Frontend: Next.js (App Router/Pages Router)
+
+Styling: Customized CSS/Tailwind (Matched to Client Brand)
+
+Data Fetching: Axios for reliable API communication.
+
+Database: Vercel Postgres SQL (Serverless SQL)
+
+Deployment: Vercel
